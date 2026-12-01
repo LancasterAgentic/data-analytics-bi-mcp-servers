@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "hotjar": {
+      "url": "https://api.universalmcp.app/mcp/hotjar"
+    },
+    "mysql": {
+      "url": "https://api.universalmcp.app/mcp/mysql"
+    },
+    "meraki-dashboard": {
+      "url": "https://api.universalmcp.app/mcp/meraki-dashboard"
+    }
+  }
+}
