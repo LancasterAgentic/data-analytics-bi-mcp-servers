@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Data, Analytics & BI by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/data-analytics-bi/](https://lancasteragentic.github.io/data-analytics-bi/) and live at [https://universalmcp.app/category/ai-data-and-automation](https://universalmcp.app/category/ai-data-and-automation):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Business Intelligence (BI) & Executive Dashboards](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/business-intelligence-dashboards-mcp-servers.md)** | 141 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/business-intelligence-dashboards/) |
+| **[ETL/ELT Pipelines & Data Orchestration](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/etl-elt-data-pipelines-mcp-servers.md)** | 172 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/etl-elt-data-pipelines/) |
+| **[Cloud Data Warehouses & Lakehouses](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/cloud-data-warehouses-mcp-servers.md)** | 110 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/cloud-data-warehouses/) |
+| **[Product Analytics, Funnels & Feature Flags](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/product-event-analytics-mcp-servers.md)** | 127 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/product-event-analytics/) |
+| **[Data Catalogs, Lineage & Data Observability](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/data-governance-catalogs-mcp-servers.md)** | 153 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/data-governance-catalogs/) |
+| **[Cloud Spreadsheets, Collaborative Tables & Models](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/spreadsheet-financial-modeling-mcp-servers.md)** | 149 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/spreadsheet-financial-modeling/) |
+| **[Geospatial, GIS, Mapping & Location Intelligence](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/geospatial-gis-mapping-mcp-servers.md)** | 329 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/geospatial-gis-mapping/) |
+| **[Customer Data Platforms (CDP) & Reverse ETL](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/reverse-etl-cdp-mcp-servers.md)** | 283 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/reverse-etl-cdp/) |
+| **[Embedded Analytics & Client-Facing Reporting](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/embedded-analytics-reporting-mcp-servers.md)** | 218 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/embedded-analytics-reporting/) |
+| **[Real-Time Streaming, Kafka & Event Brokers](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers/blob/main/industries/streaming-real-time-data-mcp-servers.md)** | 181 | [Docs Page](https://lancasteragentic.github.io/data-analytics-bi/streaming-real-time-data/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Data, Analytics & BI Software Integrations
 
 | Software | Category | Description | Connect |
